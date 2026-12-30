@@ -47,7 +47,7 @@ let msgg = <h1>Hello JSX <ButtonComponent></ButtonComponent></h1>
       <SimpleFnCmp name={"sff"}></SimpleFnCmp> */}
 
       {/* 
-      <PersInfo name={"Reddy"} age={"28"}></PersInfo>
+      <PersInfo name={"Reddy"} age={"28"}></PersInfo> // props
       <PersInfo name={"RR"} age={"26"}></PersInfo> */}
 
       {/* State  */}
